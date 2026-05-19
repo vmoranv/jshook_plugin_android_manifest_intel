@@ -1,8 +1,8 @@
 {
-  "name": "jshook-plugin-template",
-  "private": true,
-  "version": "0.1.1",
-  "description": "Standalone template repository for building jshook plugins.",
+  "name": "jshook_plugin_android_manifest_intel",
+  "private": false,
+  "version": "0.0.1",
+  "description": "jshook plugin for Android manifest intelligence and app metadata triage.",
   "type": "module",
   "packageManager": "pnpm@10.33.0",
   "scripts": {
